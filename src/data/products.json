@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "subtitle": "Mint flavor chocolate",
+    "category": "weights",
+    "price": 399,
+    "oldPrice": 499,
+    "rating": 4
+  },
+  {
+    "id": 2,
+    "subtitle": "Mint flavor chocolate",
+    "category": "cardio",
+    "price": 399,
+    "oldPrice": 499,
+    "rating": 4
+  },
+  {
+    "id": 3,
+    "subtitle": "Mint flavor chocolate",
+    "category": "accessories",
+    "price": 399,
+    "oldPrice": 499,
+    "rating": 4
+  },
+  {
+    "id": 4,
+    "subtitle": "Mint flavor chocolate",
+    "category": "weights",
+    "price": 399,
+    "oldPrice": 499,
+    "rating": 4
+  },
+  {
+    "id": 5,
+    "subtitle": "Mint flavor chocolate",
+    "category": "cardio",
+    "price": 399,
+    "oldPrice": 499,
+    "rating": 4
+  },
+  {
+    "id": 6,
+    "subtitle": "Mint flavor chocolate",
+    "category": "accessories",
+    "price": 399,
+    "oldPrice": 499,
+    "rating": 4
+  }
+]

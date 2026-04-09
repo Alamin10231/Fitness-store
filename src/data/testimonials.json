@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "The Best Training Program!",
+    "body": "The boxing program helped me build confidence, strength, and endurance. The coaches are supportive and push you to be your best. Highly recommend for anyone serious about their fitness!",
+    "name": "Stive meloni",
+    "role": "Ceo Of Miko",
+    "rating": 4.5,
+    "avatarBg": "#4cc7ff",
+    "avatarTone": "#ff5a8a",
+    "avatarInitials": "SM"
+  },
+  {
+    "id": 2,
+    "title": "The Best Training Program!",
+    "body": "The boxing program helped me build confidence, strength, and endurance. The coaches are supportive and push you to be your best. Highly recommend for anyone serious about their fitness!",
+    "name": "Stive meloni",
+    "role": "Ceo Of Miko",
+    "rating": 4.5,
+    "avatarBg": "#d8b6ff",
+    "avatarTone": "#ffce4b",
+    "avatarInitials": "SM"
+  },
+  {
+    "id": 3,
+    "title": "The Best Training Program!",
+    "body": "The boxing program helped me build confidence, strength, and endurance. The coaches are supportive and push you to be your best. Highly recommend for anyone serious about their fitness!",
+    "name": "Stive meloni",
+    "role": "Ceo Of Miko",
+    "rating": 4.5,
+    "avatarBg": "#ffbd62",
+    "avatarTone": "#9d5cff",
+    "avatarInitials": "SM"
+  },
+  {
+    "id": 4,
+    "title": "The Best Training Program!",
+    "body": "The boxing program helped me build confidence, strength, and endurance. The coaches are supportive and push you to be your best. Highly recommend for anyone serious about their fitness!",
+    "name": "Stive meloni",
+    "role": "Ceo Of Miko",
+    "rating": 4.5,
+    "avatarBg": "#c08cff",
+    "avatarTone": "#ff7ab6",
+    "avatarInitials": "SM"
+  },
+  {
+    "id": 5,
+    "title": "The Best Training Program!",
+    "body": "The boxing program helped me build confidence, strength, and endurance. The coaches are supportive and push you to be your best. Highly recommend for anyone serious about their fitness!",
+    "name": "Stive meloni",
+    "role": "Ceo Of Miko",
+    "rating": 4.5,
+    "avatarBg": "#ff8fa3",
+    "avatarTone": "#8a5cff",
+    "avatarInitials": "SM"
+  },
+  {
+    "id": 6,
+    "title": "The Best Training Program!",
+    "body": "The boxing program helped me build confidence, strength, and endurance. The coaches are supportive and push you to be your best. Highly recommend for anyone serious about their fitness!",
+    "name": "Stive meloni",
+    "role": "Ceo Of Miko",
+    "rating": 4.5,
+    "avatarBg": "#ffcf4d",
+    "avatarTone": "#ff5a8a",
+    "avatarInitials": "SM"
+  }
+]
